@@ -212,10 +212,6 @@ Pour chaque remarque, noter :
 
 Les envoyer à la personne qui vous a donné le lien de ce kit.
 
-## Licence
-
-Le moteur est un portage de [Smart Money Concepts (SMC) [LuxAlgo]](https://www.tradingview.com/script/CnB3fSph/), © LuxAlgo, publié sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Le portage en MQL5 y ajoute le détecteur de QML, le scanner et le service. Ce kit est partagé sous la même licence : citer LuxAlgo, aucun usage commercial, même licence en cas de partage.
-
 ## Avertissement
 
 Ces outils sont fournis sans garantie. Un QML signalé n'est pas une recommandation d'achat ou de vente, et le trading comporte un risque de perte en capital.
